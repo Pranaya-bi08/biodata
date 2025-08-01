@@ -1,0 +1,28 @@
+[
+    {
+        "Nama": "Abdibawa Disa Pranaya",
+        "Tanggal_lahir": "2008-9-10",
+        "Tempat_lahir": "Bandung",
+        "Usia": "16",
+        "Sekolah": "SMK MARHAS MARGAHAYU",
+
+        "alamat":{
+            "Jalan": "Kp. Babakan Rt 02 Rw 18",
+            "Desa" : "Mekarrahayu",
+            "Kecamatan" : "Margaasih"
+        },
+
+        "Hobi" : [
+            "Tidur",
+            "Musik",
+            "Main game",
+            "Basket"
+        ],
+
+        "Contact" : {
+            "Instagram" : "@pranaydis",
+            "Whatsapp" : "0819044322",
+            "Roblox" : "dicaa001"
+        } 
+    }
+]
